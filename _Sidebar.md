@@ -10,6 +10,6 @@
 - [GitHub Codespaces](Codespaces)
 - [Commands](Commands)
 - [If something goes wrong](Troubleshooting)
-- [Add a service](Add-a-service)
+- [Add your own data sources](Add-a-service)
 - [Similar tools](Similar-tools)
 - [Guide to every service](https://github.com/eliasinul/Claviger/blob/main/GUIDE.md)
