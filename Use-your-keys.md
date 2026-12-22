@@ -1,3 +1,5 @@
+To see all the steps in one project, follow the [example project](Example-project).
+
 First read what the service gives and how it is used:
 
 ```bash
