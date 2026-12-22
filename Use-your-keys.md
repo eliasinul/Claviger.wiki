@@ -3,7 +3,7 @@ To see all the steps in one project, follow the [example project](Example-projec
 First read what the service gives and how it is used:
 
 ```bash
-./claviger.py guide edh
+./el_claviger.py guide edh
 ```
 
 Then choose the way that fits your program:
@@ -20,7 +20,7 @@ For projects that read `credentials/`, such as RESource and PyPSA_BC. Link it on
 project as usual:
 
 ```bash
-./claviger.py link edh ../PyPSA_BC
+./el_claviger.py link edh ../PyPSA_BC
 ```
 
 If the project already has its own file, add `--replace`. The old file moves to `keys/replaced/`.
@@ -28,7 +28,7 @@ If the project already has its own file, add `--replace`. The old file moves to 
 A fork or a second clone works the same way. Link it to the same vault:
 
 ```bash
-./claviger.py link edh ../my-fork-of-PyPSA_BC
+./el_claviger.py link edh ../my-fork-of-PyPSA_BC
 ```
 
 The project's `.gitignore` must cover the key file; `link` stops if it does not.
@@ -39,7 +39,7 @@ For any program that takes the key from an environment variable. This works for 
 `gurobi` and `rclone`:
 
 ```bash
-./claviger.py run edh -- python my_script.py
+./el_claviger.py run edh -- python my_script.py
 ```
 
 ## C. Load it in Python
@@ -47,7 +47,7 @@ For any program that takes the key from an environment variable. This works for 
 ```python
 import sys
 sys.path.insert(0, "/path/to/Claviger")   # the folder you downloaded
-from claviger import load
+from el_claviger import load
 
 key = load("coders")                      # do not print it
 ```
