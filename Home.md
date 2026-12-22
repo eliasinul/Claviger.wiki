@@ -4,6 +4,10 @@
 
 <p align="center"><em>Latin: key-bearer.</em> One place for your API keys and solver licences.</p>
 
+> **🧩 You can add your own services.** Claviger comes with 35, and you can extend it with any data
+> source or API you use. Add a few lines to `registry.yaml`; no code is needed.
+> [See how to add your own](Add-a-service).
+
 ## Why I created this tool
 
 I build energy system models, and each project needs data from several services. My API keys ended
@@ -154,6 +158,11 @@ Do not use `pip install claviger`: that is [a different tool with the same name]
 - [If something goes wrong](Troubleshooting)
 - [Add your own data sources](Add-a-service)
 - [Guide to every service](https://github.com/eliasinul/Claviger/blob/main/GUIDE.md): its key, how to use it and what data it gives
+
+## Acknowledgements
+
+[Claude Code](https://claude.com/claude-code), Anthropic's coding assistant, helped with the scripting,
+the tests and bringing the repo to a standard layout.
 
 ## Words used here
 
